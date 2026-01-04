@@ -1,0 +1,15 @@
+
+# venv
+venv/
+pythonProject2/venv/
+
+# cache
+__pycache__/
+*.pyc
+
+# mac / editor
+.DS_Store
+.idea/
+# logs / backups
+*.log
+*.bak
