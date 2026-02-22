@@ -55,7 +55,15 @@ def apply_style(text: str, style: str) -> str:
                 .replace("大変でしたね。", "しんどかったな。")
         )
 
-    return text    
+    if style == "kansai":
+        return (
+            text.replace("ですよね。", "やんなぁ。")
+                .replace("ですね。", "やな。")
+                .replace("です", "やで。")
+                .replace("ます", "るわ。")
+        )
+
+    return text
 
 
 
